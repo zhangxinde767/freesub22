@@ -32,7 +32,7 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: ''
+      Host: google.com
 proxy-groups:
 - name: PROXIES
   type: select
